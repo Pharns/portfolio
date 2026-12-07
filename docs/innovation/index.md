@@ -4,9 +4,6 @@ description: "Runtime AI governance (SDOS — NIST OLIR Trifecta cataloged again
 
 # Innovation — Advanced Air Mobility (AAM) & RF Security
 
-!!! danger "Legal Review"
-    This project is currently undergoing legal review to ensure compliance with NDAs, intellectual property protections, and security considerations. Details may be limited until cleared for publication.
-
 **I don't just secure drones — I've designed, built, and fielded UAV systems.**
 
 This section highlights **UAV systems, RF security research, and patent-filed innovations** that combine engineering and cybersecurity. The work reflects expertise in **designing, building, and fielding operational platforms**, with projects bridging physical systems, wireless security, and enterprise applications.
