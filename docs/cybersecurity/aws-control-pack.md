@@ -59,7 +59,7 @@ Default-deny storage, evidence capture, and least-privilege IAM patterns demonst
 |-------|--------|--------|
 | Control architecture design | ✅ Complete | — |
 | CIS/NIST framework mapping | ✅ Complete | — |
-| AWS Cloud Practitioner exam | ⏳ Not yet taken | — |
+| AWS Cloud Practitioner exam | ⏳ Planned | Q2 2027 |
 | CLI implementation + capture | ⏳ Pending | — |
 | Evidence artifacts (screenshots, outputs) | ⏳ Pending | — |
 | Portfolio page update with proof | ⏳ Pending | — |

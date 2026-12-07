@@ -39,7 +39,7 @@ Security consulting practice delivering compliance automation and GRC engineerin
 Designed a UAS payload-delivery platform integrating airframe, flight computer, a secondary avionics controller, and a cargo subsystem. Authored the safety rules, operational roles, and standard operating procedures for drone operations (a risk-tiering, escalation, and approval framework). Built the security program from scratch.
 
 - **Implemented CIS Controls v8 (IG1-IG2)** mapped to NIST CSF and SOC 2 trust criteria across all business systems
-- **Remediated 15,000+ vulnerabilities** identified through continuous scanning over multi-year infrastructure lifecycle
+- **Ran continuous vulnerability management** across the infrastructure for 7 years
 - **Deployed enterprise security stack:** Self-hosted email, Nextcloud file storage, VPN remote access, backup systems, dark web monitoring, endpoint protection
 - **Maintained audit-ready posture** with documented evidence collection, access controls, and compliance configurations
 - **Architected, deployed, hardened, and maintained** all systems—no delegation; real-world GRC implementation at scale
@@ -78,7 +78,7 @@ Taught drone technology courses and prepared new pilots for the FAA Part 107 exa
 
 **Active (14):** Security+ · Network+ · A+ · Project+ · SSCP (Assoc.) · ITIL 4 · LPI Linux Essentials · CSIS · CIOS · CySA+ · CSAP · PenTest+ · CNSP · CNVP
 
-**Planned (2026):** AWS Cloud Practitioner · CCSP
+**Planned (Q2 2027):** AWS Cloud Practitioner · CCSP
 
 **Licenses:** FAA Part 107 · HAM Radio · GMRS
 
@@ -122,7 +122,7 @@ Deterministic AI orchestration with audit-grade logging. 6,361 lines Python. git
 
 ---
 
-<div style="text-align: center; margin-top: 2rem;">
+<div style="text-align: center; margin-top: 2rem;" markdown>
 <small>To save as PDF: Press Ctrl+P (Cmd+P on Mac) → Save as PDF</small>
 
 [← Back to Resume](resume.md){ .md-button } [Contact Me](contact.md){ .md-button .md-button--primary }

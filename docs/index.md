@@ -1,16 +1,10 @@
 ---
 description: "AI governance engineer. I build the runtime controls that make AI agents trusted to operate, cataloged by NIST as six Final OLIR references. 5 patent filings."
+template: home.html
+hide:
+  - navigation
+  - toc
 ---
-
-# Pharns Genece
-
-**AI Governance Engineer — Runtime AI Governance | NIST OLIR: 6 Final | USPTO Patent-Filed (5 Provisionals)**
-
-I build the governance systems that make AI agents trusted to operate — cataloged by NIST as six Final OLIR Informative References: three for the runtime framework and three for the Five Laws of AI Governance, across AI RMF 1.0, CSF 2.0, and SP 800-53 Rev 5.2.0.
-
-My perspective comes from working across the autonomy continuum: automation → autonomy → AI, from remotely operated underwater vehicles and small unmanned aircraft, through RF and spectrum sensing, to cybersecurity and digital AI agents. I governed machines that could cause great harm before I governed software, and the control problem turned out to be the same one.
-
-Runtime AI governance and governed autonomous execution — built, operating, and now cataloged in the NIST OLIR catalog with six Final Informative References.
 
 My runtime AI governance framework, SDOS, is cataloged in the NIST OLIR catalog against [AI RMF 1.0]({{ nist_ai_rmf }}){target=_blank}, [Cybersecurity Framework 2.0]({{ nist_csf }}){target=_blank}, and [SP 800-53 Rev 5.2.0]({{ nist_800_53 }}){target=_blank} — enforcement at the runtime layer, mapped to all three federal references. From patent-filed autonomous execution architecture to compliance automation, control implementation, and detection engineering, every project here demonstrates one principle: AI without governance isn't safe to ship.
 
@@ -42,8 +36,8 @@ Three Final Informative References cataloged at NIST (Final June 2026, zero comm
 Built enterprise IT security stack from scratch at USOG — CIS v8, NIST CSF, SOC 2
 </div>
 <div class="stat-tile" markdown>
-**15,000+ vulnerability findings remediated**
-Scanner-identified findings triaged and resolved across the full production estate over a 7-year tenure — endpoints, servers, and network services
+**7 years of vulnerability management**
+Scanner-identified findings triaged and resolved across endpoints, servers, and network services
 </div>
 <div class="stat-tile" markdown>
 **<48 hours**
@@ -110,7 +104,7 @@ Governed AI-to-tool connectors in daily use: a Proxmox MCP across a 48-VM cluste
 <div class="stat-grid" markdown>
 <div class="stat-tile" markdown>
 **USOG — Enterprise Infrastructure (7 Years)**
-Built the IT security stack for a drone logistics company. Implemented **CIS Controls v8 (IG1-IG2)** mapped to NIST CSF and SOC 2. Deployed secure email, Nextcloud, remote access, and monitoring. Triaged and remediated 15,000+ scanner findings across the estate over multiple years.
+Built the IT security stack for a drone logistics company. Implemented **CIS Controls v8 (IG1-IG2)** mapped to NIST CSF and SOC 2. Deployed secure email, Nextcloud, remote access, and monitoring. Ran vulnerability management across the estate for 7 years.
 <span class="tag-chip">CIS v8</span> <span class="tag-chip">NIST</span> <span class="tag-chip">Production</span>
 </div>
 
@@ -266,7 +260,7 @@ Governance-focused RF assessment of BLE and Wi-Fi activity in smart-building dep
 
 **Current capability:** Active detection/IR lab with Security Onion, TheHive/Cortex, custom SIEM rules, and authored detections. TraceLock™ RF/SDR telemetry demonstrates detection engineering fundamentals across 5 wireless sensing domains.
 
-**Growth trajectory:** CySA+ and PenTest+ earned 2026, with the CSAP, CNVP, and CNSP stackables — detection and offensive-assessment coverage on both sides of the house. Building the penetration testing portfolio through lab work and vulnerability assessments.
+**Growth trajectory:** CySA+ and PenTest+ earned 2026, with the CSAP, CNVP, and CNSP stackables — detection and offensive-assessment coverage on both sides of the house.
 
 **Why this matters:** GRC engineers who understand offensive techniques write better controls. Detection experience informs what to log and monitor.
 
@@ -312,7 +306,7 @@ Security+, CySA+, PenTest+, Network+, A+, Project+, ISC2 CC, SSCP (Assoc.), ITIL
 CySA+ and PenTest+ — plus CSAP, CNVP, CNSP stackables
 </div>
 <div class="stat-tile" markdown>
-**In Progress**
+**Planned — Q2 2027**
 AWS Cloud Practitioner, ISC² CCSP
 </div>
 </div>
@@ -337,14 +331,6 @@ I run **AAM Cyber**, a cybersecurity consultancy, and hold patent-filed IP throu
 [Consulting inquiries → AAM Cyber](contact.md#engage-aam-cyber)
 
 ---
-
-## What clients say
-
-> "Pharns delivered a complete compliance package with documentation quality that rivals consultants with twice his experience. His ability to implement technical controls while maintaining audit-ready evidence is rare."
->
-> — Compliance lead, healthcare MSP engagement, 2024 (via AAM Cyber)
-
-<small>*Client named on request under NDA; references available to hiring teams.*</small>
 
 [Let's Talk](contact.md){ .btn-warm }
 

@@ -16,7 +16,7 @@ That work sits on a GRC and cloud-security foundation: governance frameworks, co
 - **AAM/UAS depth** with patents and operational experience; FAA Part 107, RF/SDR research
 
 **Credentials:** WGU B.S. Cybersecurity (Mar 2026) · Security+/Net+/A+ · ITIL4 · ISC² CC/SSCP (Assoc.) · LPI · FAA Part 107 · HAM/GMRS
-**Earned (2026):** CySA+ · CSAP · PenTest+ · CNSP · CNVP · **Planned:** AWS CP/CCSP (2026)
+**Earned (2026):** CySA+ · CSAP · PenTest+ · CNSP · CNVP · **Planned:** AWS CP/CCSP (Q2 2027)
 
 **Links:** [GitHub](https://github.com/Pharns) · [Credly](https://www.credly.com/users/pharns) · [ORCID](https://orcid.org/0009-0009-0791-4124) · [Notes from the Field](https://research.pharns.com/)
 
@@ -51,7 +51,7 @@ Founded and led USOG. Designed a UAS payload-delivery platform integrating airfr
 
 - **Built enterprise infrastructure from scratch** — Self-hosted email, file storage (Nextcloud), remote access, backup systems, and security monitoring
 - **Implemented CIS Controls v8 (IG1-IG2)** — Mapped security baseline to NIST CSF and SOC 2 trust criteria
-- **Managed vulnerability remediation** — 15,000+ issues identified and resolved across multi-year infrastructure
+- **Managed vulnerability remediation** — scanner findings triaged and resolved across 7 years of operation
 - **Deployed security stack** — Dark web monitoring, threat intelligence feeds, endpoint protection, access controls
 - **Maintained compliance posture** — Documentation, evidence collection, and audit-ready configurations
 
@@ -137,7 +137,6 @@ Taught drone technology courses and prepared new pilots for the FAA Part 107 exa
 - **AI Security Engineer / AI Risk & Compliance** (agent-platform governance)
 - GRC Engineer (technical implementation)
 - Cloud Security Engineer (compliance/governance focus)
-- Security Controls Implementation Specialist
 - Detection Engineer
 
 **Specialized depth:**

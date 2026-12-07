@@ -100,6 +100,4 @@ Associate of ISC2 (SSCP) · ISC2 CC · CompTIA PenTest+ · CySA+ · Security+ ·
 
 ---
 
----
-
 *U.S. Citizen · Veteran · Targeting remote roles · Open to 25% in-office / relocation*

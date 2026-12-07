@@ -23,7 +23,7 @@ Focused on detection, hardening, and compliance automation with a wireless/RF ed
 - GuardDuty with findings export to locked-down S3; sample findings validation and least-privilege read for ops/IR.
 - IAM least-privilege app role scoped to one bucket and Parameter Store path, TLS enforcement, optional KMS constraints.
 - Files: `Projects/Future Projects/aws/S3-Private-Baseline.md`, `.../GuardDuty-Lake-Export.md`, `.../IAM-Least-Privilege-App-Policy.md` (add CLI outputs/screens after AWS CP pass).
-- Certification context: AWS Cloud Practitioner (pending).
+- Certification context: AWS Cloud Practitioner (planned, Q2 2027).
 
 ## TraceLock™ (signature project)
 TraceLock™ is a custom, author-built RF monitoring platform for defensive wireless awareness across Wi-Fi, BLE, SDR, GPS, and ADS-B. It emphasizes evidence-grade logging, repeatable capture workflows, and safe, non-interactive observation.

@@ -30,10 +30,11 @@ AI-augmented Cloud/GRC and Detection Engineer who builds audit-ready cloud and h
 - Developed TraceLock™ RF telemetry platform with evidence-grade logging; CI/smoke tests and secure coding patterns.
 
 ## Education & Certifications
-- B.S. Cybersecurity & Information Assurance (WGU) — in progress (Feb 2026)
+- B.S. Cybersecurity & Information Assurance (WGU) — conferred March 2026
 - CompTIA Security+; ISC² SSCP (Assoc.); ISC2 CC
 - CompTIA CSIS, Network+, CIOS, A+, Project+, LPI Linux Essentials, ITIL Foundations
-- Pending: AWS Cloud Practitioner; CySA+; PenTest+
+- CompTIA CySA+ (Feb 2026); CompTIA PenTest+ (Mar 2026); CSAP, CNSP, CNVP stackables
+- Planned (Q2 2027): AWS Cloud Practitioner; ISC² CCSP
 - Licenses: FAA Part 107; HAM/GMRS
 
 ## Keywords / Tools

@@ -43,8 +43,6 @@ Just like in a professional deployment, I started with careful planning:
 - Validated GPG signatures  
 - Created bootable media with Balena Etcher  
 
-![Proxmox Installer](../assets/screenshots/proxmox-install.png)  
-*Proxmox Installer : Verified image and bootable media.* 
 
 ---
 
@@ -54,8 +52,6 @@ Just like in a professional deployment, I started with careful planning:
 - Adjusted boot sequence for USB install  
 - Saved hardened configuration  
 
-![BIOS Screenshot](../assets/screenshots/bios-settings.png)  
-*BIOS Settings : Virtualization and security features enabled.*  
 
 ---
 

@@ -5,14 +5,14 @@ site_author: Pharns Genece
 repo_url: https://github.com/Pharns/portfolio
 repo_name: pharns/portfolio
 edit_uri: edit/main/docs/
-copyright: '© 2026 Pharns Genece. All rights reserved. · <a href="https://aamcyber.com/">AAM Cyber</a> · <a href="https://research.pharns.com/">Notes</a> · <a href="https://portfolio.pharns.com/">Portfolio</a> · <a href="https://portfolio.pharns.com/contact/">Contact</a>'
+copyright: '© 2026 Pharns Genece. All rights reserved. · <a href="https://aamcyber.com/">AAM Cyber</a> · <a href="https://research.pharns.com/">Notes</a> · <a href="https://portfolio.pharns.com/">Portfolio</a> · <a href="https://portfolio.pharns.com/contact/">Contact</a> · U.S. Citizen · Open to 25% in-office / relocation · <i>Dream! Dare! Do!</i>'
 strict: true
 theme:
   name: material
   language: en
   custom_dir: overrides
+  font: false
   features:
-  - navigation.tabs
   - navigation.top
   - navigation.sections
   - toc.integrate
@@ -25,14 +25,14 @@ theme:
   - navigation.skip
   palette:
   - scheme: default
-    primary: indigo
-    accent: cyan
+    primary: custom
+    accent: custom
     toggle:
       icon: material/weather-sunny
       name: Switch to dark mode
   - scheme: slate
-    primary: indigo
-    accent: cyan
+    primary: custom
+    accent: custom
     toggle:
       icon: material/weather-night
       name: Switch to light mode

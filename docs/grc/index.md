@@ -32,7 +32,7 @@ As the founder and systems administrator of a drone logistics company, I built t
 
 **Framework implementation:** CIS Controls v8 (IG1-IG2) mapped to NIST CSF and SOC 2 trust criteria.
 
-**Scale:** 15,000+ vulnerabilities identified and remediated over 7 years of continuous operation.
+**Scale:** vulnerability management run continuously over 7 years of operation.
 
 **This wasn't a lab project** — it was production infrastructure supporting live business operations.
 
@@ -335,7 +335,6 @@ Traditional GRC work is documentation-heavy: control matrices, policy drafting, 
 **Ideal roles:**
 - GRC Engineer (technical implementation focus)
 - Cloud Compliance Automation Engineer
-- Security Controls Implementation Specialist
 - Cloud Security Engineer (GRC focus)
 - Detection Engineering (compliance-adjacent)
 

@@ -26,7 +26,7 @@ description: "GIAP™ — Multi-agent GRC automation with n8n and CISO Assistant
 | **What I built** | Deposit-gated client portal → HMAC-authenticated webhook → n8n orchestration → CRM sync → e-signature → POA&M generation |
 | **Framework mapping** | NIST CSF · CIS Controls v8 · HIPAA · SOC 2 · PCI-DSS v4.0 · CPRA · 100+ frameworks via CISO Assistant |
 | **Measurable outcome** | ~70% reduction in audit prep time; automated full GRC lifecycle from intake to remediation; 9 active workflows; 8 test leads E2E verified |
-| **Artifacts** | [Live demo](https://portal.aamcyber.work/demo/){target=_blank} · 829-line portal · 67-file React UI · FastAPI backend |
+| **Artifacts** | 829-line portal · 67-file React UI · FastAPI backend |
 
 ---
 
@@ -35,26 +35,6 @@ description: "GIAP™ — Multi-agent GRC automation with n8n and CISO Assistant
 GIAP™ operates as the **Agentic GRC Layer** within the Governed Agentic Security Stack. While the Agentic Infrastructure layer governs the AI execution environment and the Agentic Detection layer monitors external and behavioral signals, GIAP™ governs the compliance workflows those agents execute.
 
 In this architecture, AI is not merely assisting documentation — it is embedded into operational governance. GIAP™ ensures that intake, control mapping, risk scoring, and POA&M generation occur within a structured, deposit-gated, audit-ready framework.
-
----
-
-!!! example "🔗 Live Demo — Try It Now"
-    **Experience the production intake portal yourself.** This is the actual client-facing system — security hardened, WCAG 2.1 AA compliant, and processing real engagements.
-
-    <div style="text-align: center; margin: 1em 0;">
-    <a href="https://portal.aamcyber.work/demo/" target="_blank" rel="noopener" class="md-button md-button--primary" style="font-size: 1.1em; padding: 0.8em 2em;">
-    🚀 Launch Client Portal Demo
-    </a>
-    </div>
-
-    **What you'll see:**
-
-    - Multi-step intake wizard with real-time validation
-    - XSS prevention and input sanitization in action
-    - Mobile-responsive design (test on your phone)
-    - HMAC-authenticated webhook architecture (form submissions route to production n8n)
-
-    *Note: Demo submissions are flagged and do not create real client records.*
 
 ---
 
@@ -78,8 +58,6 @@ In this architecture, AI is not merely assisting documentation — it is embedde
     **Live Domains:**
 
     - [aamcyber.com](https://aamcyber.com){target=_blank} — Marketing site (Astro + Cloudflare Pages, contact form integrated)
-    - [status.aamcyber.com](https://status.aamcyber.com/status/giap){target=_blank} — Public status page (Uptime Kuma, operational transparency)
-    - [**portal.aamcyber.work/demo**](https://portal.aamcyber.work/demo/){target=_blank} — **Client intake wizard (v2.2, security hardened) ← Try the demo!**
     - `flows.aamcyber.work` — n8n workflow automation (9 workflows) *[admin access]*
     - `files.aamcyber.work` — Nextcloud evidence vault *[admin access]*
     - `grc.aamcyber.work` — CISO Assistant GRC platform *[admin access]*
@@ -166,7 +144,7 @@ The following diagram expands each phase with technical integration points:
 ```mermaid
 flowchart TB
     subgraph P1["<b>PHASE 1: QUALIFICATION</b>"]
-        A[Client Discovery] --> B[Pre-Intake Form<br/>portal.aamcyber.work/demo]
+        A[Client Discovery] --> B[Pre-Intake Form<br/>client portal]
         B --> C{Qualify & Decide}
         C -->|No| D[Decline / Referral]
         C -->|Yes| E[Proceed to Engagement]
@@ -1039,7 +1017,6 @@ flowchart LR
 - **AI/LLM integration expertise** — MCP protocol for natural language GRC queries
 - **Healthcare compliance depth** — HIPAA Security/Privacy Rule implementation
 - **Production-grade security** — RBAC, audit logging, PHI protection, deposit gate
-- **Operational transparency** — Public status page ([status.aamcyber.com](https://status.aamcyber.com/status/giap)) demonstrates "practice what I preach" approach to availability monitoring
 - **Emerging vertical expertise** — PropTech/IoT compliance for regulated workspaces
 - **GRC domain depth** — Cross-framework mapping, POA&M generation, evidence pipelines
 - **Full-stack capability** — Static portal + n8n workflows + infrastructure automation
@@ -1047,10 +1024,6 @@ flowchart LR
 
 Pairs with [Cloud Control Pack](aws-control-pack.md) for cloud governance and [TraceLock™](tracelock.md) for RF/physical security — demonstrating end-to-end security engineering capability. For the full architecture context, see [Security Telemetry → Governance → Decision Architecture](../architecture/security-telemetry-decision-architecture.md) and [Security Decision Architecture (SDA)](../architecture/security-decision-architecture.md).
 
-!!! tip "See It In Action"
-    Don't just read about it — **experience the production system yourself.**
-
-    [🚀 Launch Client Portal Demo](https://portal.aamcyber.work/demo/){ .md-button .md-button--primary target=_blank } [📊 View Live Status](https://status.aamcyber.com/status/giap){ .md-button target=_blank }
 
 ---
 
@@ -1090,13 +1063,11 @@ GIAP (Governed Intake and Analysis Platform) is a production GRC automation plat
 **How does GIAP compare to enterprise GRC tools like ServiceNow or Archer?**
 GIAP achieves similar workflow automation at a fraction of the cost using open-source components (CISO Assistant, n8n, Nextcloud). It covers 100+ frameworks, provides HMAC-authenticated intake, and scales across client engagements — all self-hosted for data sovereignty.
 
-**Can I try a demo?**
-Yes. The live client intake portal demo is available at [portal.aamcyber.work/demo](https://portal.aamcyber.work/demo/). Demo submissions are flagged and do not create real client records.
-
 **What frameworks does GIAP support?**
 GIAP leverages CISO Assistant's 100+ framework library including NIST CSF, CIS Controls v8, PCI-DSS v4.0, SOC 2, HIPAA, ISO 27001, CPRA, and dozens of industry-specific standards with cross-framework control mapping.
 
 <br>
+
 ---
 <div style="display: flex; justify-content: space-between; align-items: center;">
     <a href="../pci-dss/" class="btn-ghost" style="text-align: left;">

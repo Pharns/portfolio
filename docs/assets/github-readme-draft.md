@@ -88,13 +88,10 @@ S3 default-deny, GuardDuty export, scoped IAM with CIS/NIST mapping.
 
 ## Credentials
 
-### Active (10)
-Security+ · Network+ · A+ · ITIL4 · ISC² CC · SSCP (Assoc.) · LPI · Project+ · CSIS · CIOS
+### Active (10 + 5 stackables)
+Security+ · Network+ · A+ · CySA+ · PenTest+ · Project+ · SSCP (Assoc.) · ISC² CC · ITIL4 · LPI · plus CSIS · CIOS · CSAP · CNSP · CNVP stackables
 
-### Scheduled (Jan 2026)
-CySA+ · PenTest+
-
-### Planned (Q1 2026)
+### Planned (Q2 2027)
 AWS Cloud Practitioner · CCSP
 
 ### Licenses

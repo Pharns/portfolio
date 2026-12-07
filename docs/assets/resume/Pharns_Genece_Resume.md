@@ -83,7 +83,7 @@ Taught drone technology courses and prepared new pilots for the FAA Part 107 exa
 - LPI Linux Essentials
 - CSIS · CIOS · CSAP · CNSP · CNVP
 
-### Planned (Q2-Q3 2026)
+### Planned (Q2 2027)
 - AWS Cloud Practitioner
 - ISC² CCSP
 

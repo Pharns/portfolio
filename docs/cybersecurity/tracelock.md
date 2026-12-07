@@ -371,6 +371,7 @@ A Raspberry Pi 4/5, RTL-SDR dongle, HackRF One (optional), BLE-capable adapter, 
 Multi-source correlation, custom detection rule authoring with tunable thresholds, false positive reduction through pattern extraction, real-time alerting, structured logging pipelines, and security hardening (parameterized queries, encrypted credentials, input validation).
 
 <br>
+
 ---
 <div style="display: flex; justify-content: space-between; align-items: center;">
     <a href="../incident-response/" class="btn-ghost" style="text-align: left;">

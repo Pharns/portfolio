@@ -11,7 +11,7 @@ description: "Download Pharns Genece's resume — AI Governance Engineer, AI Sec
 **Scan-ready proof:**
 
 - 7 years production infrastructure security (USOG, enterprise build)
-- 15,000+ vulnerabilities remediated
+- 7 years of continuous vulnerability management
 - PCI-DSS endpoint hardening delivered in <48 hours with full evidence pack
 - CIS v8, NIST CSF, SOC 2, HIPAA — in production and client engagements
 - USAF veteran, held Secret clearance (inactive), federal clearance eligible

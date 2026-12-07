@@ -1,5 +1,5 @@
 ---
-description: "Security+, Network+, A+, CySA+, PenTest+, Project+, SSCP (Associate), ISC2 CC, ITIL4, LPI. 10 industry certifications plus 5 CompTIA stackable credentials (CSAP, CNSP, CNVP, CSIS, CIOS). FAA Part 107, FCC Amateur Radio, GMRS, OSHA 30, TWIC. AWS CP and CCSP in progress. CompTIA and LPI credentials verified on Credly."
+description: "Security+, Network+, A+, CySA+, PenTest+, Project+, SSCP (Associate), ISC2 CC, ITIL4, LPI. 10 industry certifications plus 5 CompTIA stackable credentials (CSAP, CNSP, CNVP, CSIS, CIOS). FAA Part 107, FCC Amateur Radio, GMRS, OSHA 30, TWIC. AWS CP and CCSP planned for Q2 2027. CompTIA and LPI credentials verified on Credly."
 ---
 
 # Certifications & Education
@@ -14,6 +14,7 @@ description: "Security+, Network+, A+, CySA+, PenTest+, Project+, SSCP (Associat
 ## Certification Roadmap
 
 ```mermaid
+%%{init: {'theme': 'base', 'themeVariables': {'fontFamily': '-apple-system, BlinkMacSystemFont, system-ui, sans-serif', 'fontSize': '14px', 'sectionBkgColor': 'rgba(21,70,224,0.06)', 'altSectionBkgColor': 'rgba(21,70,224,0.0)', 'sectionBkgColor2': 'rgba(21,70,224,0.06)', 'doneTaskBkgColor': '#1546e0', 'doneTaskBorderColor': '#1546e0', 'activeTaskBkgColor': '#7d9bff', 'activeTaskBorderColor': '#1546e0', 'taskBkgColor': '#7d9bff', 'taskBorderColor': '#1546e0', 'taskTextColor': '#ffffff', 'taskTextOutsideColor': '#6b7590', 'taskTextDarkColor': '#6b7590', 'taskTextLightColor': '#ffffff', 'taskTextClickableColor': '#1546e0', 'titleColor': '#6b7590', 'gridColor': 'rgba(138,147,171,0.35)', 'todayLineColor': '#1546e0'}, 'gantt': {'barHeight': 18, 'barGap': 6, 'fontSize': 13, 'sectionFontSize': 13}}}%%
 gantt
     title Certification Timeline — GRC + Detection Engineering Path
     dateFormat YYYY-MM
@@ -40,8 +41,8 @@ gantt
     CNVP (Complete)                :done, 2026-03, 2026-04
 
     section Cloud & GRC
-    AWS Cloud Practitioner         :active, 2026-04, 2026-06
-    ISC2 CCSP                      :2026-07, 2026-09
+    AWS Cloud Practitioner         :active, 2027-04, 2027-05
+    ISC2 CCSP                      :2027-05, 2027-06
 ```
 
 *Figure: Gantt chart showing certification timeline from 2024–2026, organized by Foundation, Ops & Management, Security Specialist, and Cloud & GRC tracks. Completed certifications in green, active/planned in blue/gray.*
@@ -130,12 +131,12 @@ Advanced analytics and detection specialization built on Security+ and CySA+. Va
 
 ---
 
-## Planned — 2026
+## Planned — 2027
 
 | Credential | Target | Why This Matters |
 |------------|--------|------------------|
-| **AWS Cloud Practitioner (CLF-C02)** | Q2 2026 | Validates cloud fundamentals for AWS security work |
-| **ISC² CCSP** | Q3 2026 | Cloud security architecture, validates senior cloud security positioning |
+| **AWS Cloud Practitioner (CLF-C02)** | Q2 2027 | Validates cloud fundamentals for AWS security work |
+| **ISC² CCSP** | Q2 2027 | Cloud security architecture, validates senior cloud security positioning |
 
 **Cloud roadmap rationale:** AWS Control Pack portfolio project demonstrates hands-on cloud security. Certifications validate the underlying knowledge for hiring managers who require formal credentials.
 

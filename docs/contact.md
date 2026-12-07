@@ -25,10 +25,6 @@ Typical response: < 24 hours
 </div>
 
 <div class="stat-tile" markdown>
-Quick intro conversations welcome
-</div>
-
-<div class="stat-tile" markdown>
 **LinkedIn**
 
 [linkedin.com/in/pharns](https://linkedin.com/in/pharns)
