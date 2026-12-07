@@ -9,7 +9,7 @@ hide:
 
 **Security Engineer | GRC, Cloud Security & Detection Engineering**
 
-📧 career@pharns.com · 🌐 portfolio.pharns.com · 💼 linkedin.com/in/pharns · 📍 Remote (US/EU/International)
+📧 career@pharns.com · 🌐 portfolio.pharns.com · 💼 linkedin.com/in/pharns · 📍 U.S. Citizen · Open to 25% in-office / relocation
 
 ---
 
@@ -117,8 +117,8 @@ Deterministic AI orchestration with audit-grade logging. 6,361 lines Python. git
 | **Clearance** | Held Secret (USAF, inactive); clearance-eligible |
 | **Availability** | Immediately |
 | **Work Style** | Remote-first · Async collaboration · US/EU/LatAm time zones |
-| **International** | Open to global opportunities; visa sponsorship required for relocation |
-| **Patents** | USPTO grants in UAV payload and delivery systems |
+| **Location** | U.S. Citizen · Open to 25% in-office / relocation |
+| **Patents** | USPTO patent filings (named inventor) in UAV payload and delivery systems |
 
 ---
 

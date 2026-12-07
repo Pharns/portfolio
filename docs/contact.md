@@ -93,7 +93,7 @@ Snapshot and download options
 - RF/UAS cyber-physical security assessment
 - Compliance automation architecture and implementation
 
-**Engagement models:** Project-based · Retainer · 1099 contract · International contractor available
+**Engagement models:** Project-based · Retainer · 1099 contract
 
 [Email for consulting →](mailto:career@pharns.com){ .btn-primary }
 
@@ -108,19 +108,17 @@ Snapshot and download options
 | **Availability** | Available now |
 | **Work Style** | Remote-first; async-ready with distributed team experience |
 | **Time Zones** | US/EU/LatAm — flexible overlap hours |
-| **International** | Actively seeking global opportunities; visa sponsorship required for non-US |
+| **Location** | U.S. Citizen · Open to 25% in-office / relocation |
 | **Travel** | Open to travel; relocation considered for right opportunity |
-| **Engagement** | W-2, contract, or consulting — contractor/1099 available for international companies |
+| **Engagement** | W-2, contract, or consulting |
 | **Compensation** | Competitive and negotiable based on role scope, responsibilities, and total package |
 
 ---
 
 ## Work preferences
 
-- **Actively seeking international opportunities** — EU, UK, Canada, APAC welcome
+- **U.S. Citizen · Open to 25% in-office / relocation**
 - Remote-first with async collaboration experience (distributed teams across US/EU/LatAm)
-- **Contractor/1099 available** for international companies without US entity
-- Open to relocation for the right opportunity (visa sponsorship required)
 - W-2, contract, or consulting — flexible engagement models
 - **Defense/Federal** — US veteran preference eligible, clearance-ready
 
@@ -167,15 +165,15 @@ I respond to all legitimate inquiries. Looking forward to connecting.
       "name": "What is Pharns Genece's current availability?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Available now for W-2, contract, or consulting engagements. Contractor/1099 arrangements are also available for international companies without a US entity."
+        "text": "Available now for W-2, contract, or consulting engagements."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Pharns accept international opportunities?",
+      "name": "Is Pharns open to in-office work or relocation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Pharns is actively seeking global opportunities in the EU, UK, Canada, and APAC. Visa sponsorship is required for non-US positions. Flexible overlap hours across US, EU, and LatAm time zones."
+        "text": "Yes. Pharns is a U.S. Citizen, open to 25% in-office work or relocation. Flexible overlap hours across US, EU, and LatAm time zones."
       }
     },
     {

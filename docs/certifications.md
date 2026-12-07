@@ -1,5 +1,5 @@
 ---
-description: "Security+, Network+, A+, CySA+, PenTest+, Project+, SSCP, ISC2 CC, ITIL4, LPI. 10 industry certifications plus 5 CompTIA stackable credentials (CSAP, CNSP, CNVP, CSIS, CIOS). FAA Part 107, FCC Amateur Radio, GMRS, OSHA 30, TWIC. AWS CP and CCSP in progress. CompTIA and LPI credentials verified on Credly."
+description: "Security+, Network+, A+, CySA+, PenTest+, Project+, SSCP (Associate), ISC2 CC, ITIL4, LPI. 10 industry certifications plus 5 CompTIA stackable credentials (CSAP, CNSP, CNVP, CSIS, CIOS). FAA Part 107, FCC Amateur Radio, GMRS, OSHA 30, TWIC. AWS CP and CCSP in progress. CompTIA and LPI credentials verified on Credly."
 ---
 
 # Certifications & Education
@@ -32,7 +32,7 @@ gantt
     Project+ (Complete)            :done, 2025-11, 2025-12
 
     section Security Specialist
-    SSCP (Complete)                :done, 2025-08, 2025-09
+    SSCP Associate (Complete)                :done, 2025-08, 2025-09
     CySA+ (Complete)               :done, 2026-02, 2026-03
     CSAP (Complete)                :done, 2026-02, 2026-03
     PenTest+ (Complete)            :done, 2026-03, 2026-04
@@ -109,7 +109,7 @@ Advanced analytics and detection specialization built on Security+ and CySA+. Va
 | **CompTIA Security+ ce** | Jan 2025 | Core security concepts, risk management, compliance | All security roles |
 | **CompTIA CNSP (Stackable)** | Mar 2026 | Network security architecture, defense strategies, secure infrastructure (Network+ + PenTest+) | Network Security, Purple Team |
 | **CompTIA CNVP (Stackable)** | Mar 2026 | Vulnerability assessment, network scanning, remediation (Network+ + CySA+) | Vulnerability Management, PenTest |
-| **ISC² SSCP** | Aug 2025 | Security operations, access controls, incident response | SOC, Security Ops |
+| **ISC² SSCP (Associate)** | Aug 2025 | Security operations, access controls, incident response | SOC, Security Ops |
 | **CompTIA CSIS** | Jan 2025 | Infrastructure security (Security+ + Network+ + A+) | Security Engineering |
 
 ### Networking & Infrastructure
@@ -181,9 +181,9 @@ Advanced analytics and detection specialization built on Security+ and CySA+. Va
 
 | Target Role | Key Certifications | Status |
 |-------------|-------------------|--------|
-| **GRC Engineer** | Security+, SSCP, ITIL4, Project+ | ✅ Ready |
+| **GRC Engineer** | Security+, SSCP (Assoc.), ITIL4, Project+ | ✅ Ready |
 | **Cloud Security Engineer** | Security+, Network+, AWS CP (planned), CCSP (planned) | 🔄 In Progress |
-| **Detection Engineer** | Security+, SSCP, CySA+, CSAP | ✅ Ready |
+| **Detection Engineer** | Security+, SSCP (Assoc.), CySA+, CSAP | ✅ Ready |
 | **Security Analyst** | Security+, CySA+, Network+ | ✅ Ready |
 | **Penetration Tester** | PenTest+, CNSP, CNVP, Security+, Network+ | ✅ Ready |
 

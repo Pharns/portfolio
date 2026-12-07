@@ -111,8 +111,6 @@ CIS Controls v8, PCI-DSS v4.0, SOC 2, ISO 27001.
 - [Patent portfolio](https://portfolio.pharns.com/innovation/patent-portfolio/): Five U.S. provisional applications, 45 families, 334 claims.
 - [Governed Agent Gateway](https://portfolio.pharns.com/innovation/governed-agent-gateway/): Orchestration with policy enforcement separated from model execution.
 - [AgenticOS](https://portfolio.pharns.com/innovation/agenticos/): Deterministic agent orchestration with explainable routing and audit-grade logging.
-- [SDR & RF security research](https://portfolio.pharns.com/innovation/rf-security/): UAV C2 link analysis, wireless protocol reverse engineering, HackRF/RTL-SDR testing.
-- [Drone payload systems](https://portfolio.pharns.com/innovation/drone-payload-systems/): UAV payload architectures for wireless security testing and field operations.
 
 ## Links
 

@@ -150,7 +150,7 @@ Taught drone technology courses and prepared new pilots for the FAA Part 107 exa
 
 - Penetration Testing · Offensive Security (active lab, CySA+ and PenTest+ earned 2026)
 
-**Actively seeking international opportunities.** Remote-first with async collaboration experience across US/EU/LatAm time zones. Contractor/consulting available for non-US companies; visa sponsorship required for relocation.
+**U.S. Citizen · Open to 25% in-office / relocation.** Remote-first with async collaboration experience across US/EU/LatAm time zones.
 
 ---
 

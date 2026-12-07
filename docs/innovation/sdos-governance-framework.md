@@ -30,7 +30,7 @@ AI agents are being deployed into enterprise environments at an accelerating rat
 
 That is not governance. That is hope.
 
-The industry is converging on runtime control — Microsoft, Anthropic and Palo Alto Networks have all moved this direction since 2026, among others. That convergence is confirmation, not competition: it means the control point is real. The open question is *where the boundary sits*. The current landscape answers it four ways, and each leaves the same structural gap:
+The industry is converging on runtime control. That convergence is confirmation, not competition: it means the control point is real. The open question is *where the boundary sits*. The current landscape answers it four ways, and each leaves the same structural gap:
 
 **Prompt-level guardrails.** System prompts that say "don't do harmful things." These are suggestions to a statistical model, not enforceable policy. A sufficiently creative prompt injection, a model update that shifts behavior, or a multi-step reasoning chain that rationalizes an exception — any of these can bypass prompt-level controls. There is no enforcement mechanism. There is no audit trail that exists independent of the model's own reporting.
 

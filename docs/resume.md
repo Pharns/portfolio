@@ -50,8 +50,8 @@ View my full resume below or download for offline use.
 | **Certifications** | Security+ · CySA+ · PenTest+ · Network+ · A+ · Project+ · SSCP (Assoc.) · ISC2 CC · ITIL4 · LPI — 10 total, plus 5 CompTIA stackables (CSAP, CNSP, CNVP, CSIS, CIOS) |
 | **Licenses** | FAA Part 107 Remote Pilot · FCC Amateur Radio (Technician) · FCC GMRS · OSHA 30 · TWIC |
 | **Clearance** | Held Secret (USAF, inactive); clearance-eligible |
-| **Location** | Remote-first · US Citizen · International opportunities welcome |
-| **Engagement** | W-2, contract, or consulting — contractor available for non-US companies |
+| **Location** | U.S. Citizen · Open to 25% in-office / relocation |
+| **Engagement** | W-2, contract, or consulting |
 
 ---
 

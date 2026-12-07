@@ -112,6 +112,14 @@ exclude_docs: |
   python/projects/index.md
   grc-resume.md
   assets/resume/Pharns_Genece_Resume.md
+  assets/resume/README.md
+  assets/github-readme-draft.md
+  cybersecurity/ajr-agentic-job-radar.md
+  cybersecurity/blog-writeups.md
+  innovation/drone-payload-systems.md
+  innovation/rf-security.md
+  innovation/modular-designs.md
+  innovation/innovation-blogs.md
 plugins:
 - search
 - git-revision-date-localized:
@@ -166,7 +174,6 @@ nav:
     - Build Journey: cybersecurity/homelab-journey.md
     - TraceLock Architecture: cybersecurity/trace-lock-diagram.md
     - TraceLock Telemetry-to-Decision: cybersecurity/trace-lock-telemetry-to-decision.md
-    - Blog Writeups: cybersecurity/blog-writeups.md
 - Projects: projects.md
 - Innovation:
   - Overview: innovation/index.md
@@ -177,10 +184,6 @@ nav:
   - Patent Portfolio: innovation/patent-portfolio.md
   - AgenticOS — AI Orchestration: innovation/agenticos.md
   - Agentic Infrastructure Audit: innovation/agentic-infrastructure-audit.md
-  - Drone Payload Systems: innovation/drone-payload-systems.md
-  - SDR & RF Security Research: innovation/rf-security.md
-  - 3D-Printed & Modular Systems: innovation/modular-designs.md
-  - Innovation Write-Ups: innovation/innovation-blogs.md
 - Certifications: certifications.md
 - Resume: resume.md
 - Contact: contact.md

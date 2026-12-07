@@ -16,7 +16,7 @@ My runtime AI governance framework, SDOS, is cataloged in the NIST OLIR catalog 
 
 Best fit for teams that need governed AI execution, not just policy decks.
 
-USAF Veteran · Held Secret clearance (inactive), clearance-eligible · Security+/CySA+/PenTest+/SSCP · FAA Part 107 · B.S. Cybersecurity (March 2026)
+USAF Veteran · Held Secret clearance (inactive), clearance-eligible · Security+/CySA+/PenTest+/SSCP (Assoc.) · FAA Part 107 · B.S. Cybersecurity (March 2026)
 
 Founder of [AAM Cyber →](https://aamcyber.com/){target=_blank}
 
@@ -230,7 +230,7 @@ S3 default-deny storage, GuardDuty findings export, scoped IAM with CIS/NIST map
 
 <div class="stat-tile" markdown>
 **TraceLock™ — RF Threat Detection**
-Patent-filed 6-domain wireless monitoring (Wi-Fi/BLE/SDR/GPS/ADS-B). Evidence-grade logging architecture and detection engineering.
+Patent-filed multi-domain wireless monitoring (Wi-Fi/BLE/SDR/GPS/ADS-B). Evidence-grade logging architecture and detection engineering.
 <span class="tag-chip">Detection</span> <span class="tag-chip">RF/SDR</span> <span class="tag-chip">Python</span>
 [View Project](cybersecurity/tracelock.md)
 </div>
@@ -360,7 +360,7 @@ Advanced Air Mobility (AAM) security requires practitioners who understand the e
 |------------|----------|
 | **UAV Engineering** | Designed, built, and fielded operational UAV systems |
 | **USPTO Patent Filings** | Patent filings (named inventor) in UAV payload and delivery architectures |
-| **RF Threat Detection** | TraceLock™ 6-domain correlation (Wi-Fi/BLE/SDR/GPS/ADS-B) — rogue APs, trackers, drone proximity |
+| **RF Threat Detection** | TraceLock™ multi-domain correlation (Wi-Fi/BLE/SDR/GPS/ADS-B) — rogue APs, trackers, drone proximity |
 | **Aviation Credentials** | FAA Part 107 certified drone pilot |
 | **SDR/Wireless** | HackRF, RTL-SDR — spectrum analysis and signal intelligence |
 | **Consulting** | AAM Cyber — cyber-physical security services |
