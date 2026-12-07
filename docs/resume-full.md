@@ -36,7 +36,7 @@ Security consulting practice delivering compliance automation and GRC engineerin
 ### USOG — Founder / Security & Systems Lead
 *2018 – 2025 · Drone Logistics & Operations*
 
-Led drone logistics company while serving as hands-on systems administrator. Built entire IT security infrastructure from scratch.
+Designed a UAS payload-delivery platform integrating airframe, flight computer, a secondary avionics controller, and a cargo subsystem. Authored the safety rules, operational roles, and standard operating procedures for drone operations (a risk-tiering, escalation, and approval framework). Built the security program from scratch.
 
 - **Implemented CIS Controls v8 (IG1-IG2)** mapped to NIST CSF and SOC 2 trust criteria across all business systems
 - **Remediated 15,000+ vulnerabilities** identified through continuous scanning over multi-year infrastructure lifecycle

@@ -24,7 +24,7 @@ The work grew out of a practical problem: autonomous AI agents need enforceable 
     | **Independent claims** | 47 |
     | **Dependent claims** | 287 |
     | **Total claims** | 334 |
-    | **Assignee** | Dedicated IP holding entity (assignment submitted for recordation) |
+    | **Assignee** | Dedicated IP holding entity (assignment recorded at the USPTO) |
     | **Status** | Patent-filed (non-provisional in progress, target April 4, 2027) |
 
 ---
@@ -73,7 +73,7 @@ For hiring managers and technical leaders evaluating candidates, a patent portfo
 
 ## IP structure
 
-All intellectual property is held by a dedicated IP holding entity, with assignment submitted for recordation at the USPTO. This structure separates IP ownership from operating entities, which is standard practice for protecting valuable patents from business liability exposure.
+All intellectual property is held by a dedicated IP holding entity, with assignment recorded at the USPTO. This structure separates IP ownership from operating entities, which is standard practice for protecting valuable patents from business liability exposure.
 
 The entity structure ensures that the IP remains protected regardless of what happens at the operating company level — a governance decision that reflects the same architectural thinking applied to the technical work itself.
 

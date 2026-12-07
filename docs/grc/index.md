@@ -350,7 +350,7 @@ Traditional GRC work is documentation-heavy: control matrices, policy drafting, 
 <div class="stat-grid" markdown>
 <div class="stat-tile" markdown>
 **🤖 GIAP™ — Governed Intake and Analysis Platform** ⭐ *(MVP Complete)*
-Production GRC platform with [live demo](https://portal.aamcyber.work/demo/){target=_blank}. 100+ frameworks, HMAC webhooks, end-to-end automation.
+Production GRC platform. 100+ frameworks, HMAC webhooks, end-to-end automation.
 [View Project](../cybersecurity/giap.md)
 </div>
 

@@ -98,7 +98,7 @@ Python RF/BLE/Wi-Fi/ADS-B detection platform. **Pilot study (n=3 controlled runs
 
 <div class="stat-tile" markdown>
 **MCP Servers (production)**
-Governed AI-to-tool connectors in daily use: a Proxmox MCP across a 48-VM cluster + a 61-tool governance MCP with HMAC-SHA256 module signing and per-tool access control.
+Governed AI-to-tool connectors in daily use: a Proxmox MCP across a 48-VM cluster + a governance MCP server with signed modules and per-tool access control.
 <span class="tag-chip">Python</span> <span class="tag-chip">MCP</span> <span class="tag-chip">Access Control</span>
 </div>
 </div>
@@ -209,9 +209,9 @@ Use LLM tools for accelerated policy drafting, control mapping, and documentatio
 <div class="stat-grid" markdown>
 <div class="stat-tile" markdown>
 **GIAP™ — Governed Intake and Analysis Platform** ⭐
-Production GRC platform with live demo. CISO Assistant + n8n + Nextcloud + SuiteCRM. 100+ frameworks, HMAC-authenticated webhooks, end-to-end intake automation.
-<span class="tag-chip">GRC</span> <span class="tag-chip">Automation</span> <span class="tag-chip">Live Demo</span>
-[View Case Study](cybersecurity/giap.md) · [Try Live Demo](https://portal.aamcyber.work/demo/){target=_blank}
+Production GRC platform. CISO Assistant + n8n + Nextcloud + SuiteCRM. 100+ frameworks, HMAC-authenticated webhooks, end-to-end intake automation.
+<span class="tag-chip">GRC</span> <span class="tag-chip">Automation</span>
+[View Case Study](cybersecurity/giap.md)
 </div>
 
 <div class="stat-tile" markdown>
@@ -288,7 +288,7 @@ Security operations are documentation-heavy: control matrices, policy drafts, ev
 | Reduced manual SIEM authoring effort | LLM-assisted detection content with analyst review gate |
 | Repeatable compliance delivery at scale | GIAP™ workflow automation — intake → framework → evidence |
 
-**Production systems:** GIAP™ (live GRC automation platform — [try the demo](https://portal.aamcyber.work/demo/){target=_blank}), TraceLock™ (RF threat detection with AI-assisted tuning and false-positive reduction), governed two-machine AI agent environment with fixed-schema audit outputs and drift detection.
+**Production systems:** GIAP™ (GRC automation platform), TraceLock™ (RF threat detection with AI-assisted tuning and false-positive reduction), governed two-machine AI agent environment with fixed-schema audit outputs and drift detection.
 
 **Skills:** Prompt Engineering · Multi-Agent Orchestration · Structured Output Design · n8n Workflow Automation · MCP Protocol · AI-Assisted Detection Tuning
 

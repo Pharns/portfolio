@@ -18,10 +18,10 @@ These signature projects demonstrate production-grade implementation and unique 
 <div class="stat-grid" markdown>
 <div class="stat-tile" markdown>
 **GIAP™ — Governed Intake and Analysis Platform** <span class="status-badge">MVP Complete</span>
-Production GRC platform with [live demo](https://portal.aamcyber.work/demo/){target=_blank}. CISO Assistant + n8n + Nextcloud + SuiteCRM. 100+ frameworks, HMAC webhooks, end-to-end automation.
-<span class="tag-chip">GRC</span> <span class="tag-chip">Automation</span> <span class="tag-chip">Live Demo</span>
+Production GRC platform. CISO Assistant + n8n + Nextcloud + SuiteCRM. 100+ frameworks, HMAC webhooks, end-to-end automation.
+<span class="tag-chip">GRC</span> <span class="tag-chip">Automation</span>
 **Tech:** Proxmox, CISO Assistant, n8n, Nextcloud, SuiteCRM, FastAPI, React
-[Read Full Case Study](cybersecurity/giap.md) · [Try Live Demo](https://portal.aamcyber.work/demo/){target=_blank}
+[Read Full Case Study](cybersecurity/giap.md)
 <small>**Why this matters:** Production platform processing real compliance workflows — not a lab project</small>
 </div>
 <div class="stat-tile" markdown>

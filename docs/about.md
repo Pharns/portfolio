@@ -47,7 +47,7 @@ Built GIAP™ governance automation platform (CISO Assistant + n8n + Nextcloud) 
 ### USOG — Founder / Security & Systems Lead
 *2018 – 2025 · Drone Logistics & Operations*
 
-Led drone logistics company. As a startup, served as the hands-on builder and systems lead — built the entire IT security infrastructure from a single email address to production-grade systems:
+Founded and led USOG. Designed a UAS payload-delivery platform integrating airframe, flight computer, a secondary avionics controller, and a cargo subsystem. Authored the safety rules, operational roles, and standard operating procedures for drone operations (a risk-tiering, escalation, and approval framework). Built the security program from scratch:
 
 - **Built enterprise infrastructure from scratch** — Self-hosted email, file storage (Nextcloud), remote access, backup systems, and security monitoring
 - **Implemented CIS Controls v8 (IG1-IG2)** — Mapped security baseline to NIST CSF and SOC 2 trust criteria
@@ -55,7 +55,7 @@ Led drone logistics company. As a startup, served as the hands-on builder and sy
 - **Deployed security stack** — Dark web monitoring, threat intelligence feeds, endpoint protection, access controls
 - **Maintained compliance posture** — Documentation, evidence collection, and audit-ready configurations
 
-This wasn't delegated — I architected, deployed, hardened, and maintained every system. Real-world GRC implementation at scale.
+This wasn't delegated — I architected, deployed, hardened, and maintained every system, with no dedicated security staff.
 
 ### United States Air Force — Aeromedical Evacuation Aircrew
 *Career USAF · Military Aviation*

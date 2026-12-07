@@ -59,7 +59,7 @@ View my full resume below or download for offline use.
 
 - **Built and secured production infrastructure** for drone logistics company (CIS v8, NIST CSF, SOC 2)
 - **Delivered client compliance work** in healthcare (HIPAA), financial services (PCI-DSS), and legal
-- **Created GIAP™** — Production GRC automation platform with [live demo](https://portal.aamcyber.work/demo/){target=_blank}
+- **Created GIAP™** — Production GRC automation platform
 - **Developed TraceLock™** — Patent-filed RF threat detection (12,500 LOC, 5 wireless sensing domains)
 - **USPTO patent filings** (named inventor) in UAV payload and delivery systems
 
@@ -67,4 +67,4 @@ View my full resume below or download for offline use.
 
 ## Prefer to connect directly?
 
-[Schedule a Call](https://cal.pharns.com/meet/intro){target=_blank .md-button .md-button--primary } [Email Me](mailto:career@pharns.com){ .md-button } [LinkedIn](https://linkedin.com/in/pharns){ .md-button }
+[Email Me](mailto:career@pharns.com){ .md-button .md-button--primary } [LinkedIn](https://linkedin.com/in/pharns){ .md-button }

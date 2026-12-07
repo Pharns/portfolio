@@ -25,10 +25,6 @@ Typical response: < 24 hours
 </div>
 
 <div class="stat-tile" markdown>
-**Schedule a Call**
-
-[Book 15-min intro](https://cal.pharns.com/meet/intro){target=_blank}
-
 Quick intro conversations welcome
 </div>
 
@@ -181,7 +177,7 @@ I respond to all legitimate inquiries. Looking forward to connecting.
       "name": "What is the best way to contact Pharns Genece?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Email at career@pharns.com is preferred with a typical response time under 24 hours. You can also book a 15-minute intro call or connect on LinkedIn at linkedin.com/in/pharns."
+        "text": "Email at career@pharns.com is preferred with a typical response time under 24 hours. You can also connect on LinkedIn at linkedin.com/in/pharns."
       }
     }
   ]

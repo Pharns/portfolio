@@ -34,7 +34,7 @@ AI security engineer who builds the runtime controls that keep autonomous AI sys
 
 ### Enterprise AI-Governance System — Architecture & Build · 2024 – Present
 *Founder / Principal Architect · Python*
-Architected and built an enterprise AI-governance system from the ground up — intake, risk tiering, dispatch-time policy enforcement, escalation, and tamper-evident audit. Implemented policy enforcement points governing agent actions, memory access, and egress; built governed vector memory with trust-weighted retrieval and contradiction detection. Authored governance control-mappings aligned to NIST AI RMF, ISO 42001, and the EU AI Act — **six crosswalks (two sets of three) cataloged as Final Informative References on NIST's OLIR program** (independent, publicly verifiable on csrc.nist.gov). Filed five USPTO provisional patents (AI governance & agent security) on the methods.
+Architected and built an enterprise AI-governance system from the ground up — intake, risk tiering, dispatch-time policy enforcement, escalation, and tamper-evident audit. Implemented policy enforcement points governing agent actions, memory access, and egress; built governed vector memory with trust-weighted retrieval and contradiction detection. Authored governance control-mappings aligned to NIST AI RMF, ISO 42001, and the EU AI Act. **Six of these crosswalks (two sets of three: AI RMF 1.0, CSF 2.0, SP 800-53 Rev 5.2.0) are cataloged as Final Informative References on NIST's OLIR program** (independent, publicly verifiable on csrc.nist.gov). Filed five USPTO provisional patents (AI governance & agent security) on the methods.
 
 ### Security, Privacy & AI-Compliance Consultant — External Clients (AAM Cyber) · Dec 2024 – Present
 *Retained by external clients across multiple engagements — financial, legal, and senior-care sectors*
@@ -50,19 +50,15 @@ Designed a UAS payload-delivery platform integrating airframe, flight computer, 
 
 ### TraceLock — Multi-Domain Signal Detection & Correlation
 *Python · Kismet · SDR · 2024 – Present*
-Multi-protocol detection platform fusing RF, BLE, Wi-Fi, and ADS-B telemetry with behavioral analytics and baseline anomaly detection. **Detected all target events across three controlled runs vs. 43% with the manual baseline; 57% time reduction; fully reproducible** — KPI-driven, with SHA-256 integrity validation on all captured evidence. Runs in production on a Raspberry Pi sensor; undergraduate capstone extended into an ongoing system. **Governed under the same control model I apply to software agents** — defined detection thresholds, escalation criteria, evidence integrity, and the human-decision boundary.
+Multi-protocol detection platform fusing RF, BLE, Wi-Fi, and ADS-B telemetry with behavioral analytics and baseline anomaly detection. **Detected all target events across three controlled runs vs. 43% with the manual baseline; 57% time reduction; fully reproducible** — KPI-driven, with SHA-256 integrity validation on all captured evidence. Field-tested on a Raspberry Pi sensor against planted targets; undergraduate capstone extended into an ongoing system. **Governed under the same control model I apply to software agents** — defined detection thresholds, escalation criteria, evidence integrity, and the human-decision boundary.
 
 ### Governance for Autonomous Physical Systems — FAA UAS/AAM Control Alignment
 *Published reference · aamcyber.com*
 Published a principles-mapped control alignment for FAA-regulated autonomous UAS and AAM operations, built from first principles against FAA source material because no single enforceable federal AI governance standard covers that domain yet. **Writing controls where the standard does not exist is a different skill than mapping to one that does** — and it is the same position frontier AI is in now. Antecedent: commercial drone-delivery operations flying automated and autonomous missions under FAA Part 107, where the remote-pilot-in-command requirement is a regulator-mandated human-in-the-loop control on an autonomous system.
 
-### AJR — LLM-Assisted Signal Ingestion & Routing Pipeline
-*Python · n8n · Claude API · 2025 – Present*
-Production detection-and-enrichment pipeline ingesting ~170–193 items/run from 28+ web sources, RSS feeds, and three aggregators (dedup, normalization, enrichment), twice daily. Uses Claude to extract structured TTP-style indicators and generate hunting/triage queries from unstructured text — the same architecture as a CTI enrichment pipeline. Scheduled, server-side, monitored.
-
 ### MCP Server Development — AI-to-Tool Connectors
 *Python · Node · Model Context Protocol · 2025 – Present*
-Designed and operate MCP servers exposing external infrastructure and data as governed AI-callable tools: a Proxmox server in daily use across a 48-VM homelab, and a multi-module governance server (61 tools across 10 signed modules) spanning threat-hunt, compliance, and OSINT — with signed-module identity verification and hot-reload for safe runtime tool management.
+Designed and operate MCP servers exposing external infrastructure and data as governed AI-callable tools: a Proxmox server in daily use across a 48-VM homelab, and a multi-module governance server spanning threat-hunt, compliance, and OSINT — with signed-module identity verification and hot-reload for safe runtime tool management.
 
 ---
 
