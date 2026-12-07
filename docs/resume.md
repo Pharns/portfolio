@@ -45,7 +45,7 @@ View my full resume below or download for offline use.
 | Category | Details |
 |----------|---------|
 | **Target roles** | Security Architect · GRC Engineer · Cloud Security Engineer · Detection Engineer |
-| **Experience** | 7 years enterprise infrastructure (USOG) · career USAF veteran |
+| **Experience** | Founder, USOG drone logistics (2018–2025): 14+ aircraft, up to 18 staff, BVLOS under FAA waiver · career USAF veteran |
 | **Education** | B.S. Cybersecurity & Information Assurance (WGU) — Mar 2026 |
 | **Certifications** | Security+ · CySA+ · PenTest+ · Network+ · A+ · Project+ · SSCP (Assoc.) · ISC2 CC · ITIL4 · LPI — 10 total, plus 5 CompTIA stackables (CSAP, CNSP, CNVP, CSIS, CIOS) |
 | **Licenses** | FAA Part 107 Remote Pilot · FCC Amateur Radio (Technician) · FCC GMRS · OSHA 30 · TWIC |

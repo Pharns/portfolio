@@ -138,7 +138,7 @@ Comprehensive security assessment and remediation. M365 hardening, dark web moni
 !!! abstract "Aerospace & Defense Recruiters — Unique AAM/UAS Credentials"
     **I don't just study drone security — I've designed, built, and fielded operational UAV systems.**
 
-    - **Founder & operator of a drone logistics company** (USOG, 2018–2025) — 7 years hands-on operational experience
+    - **Founder & operator of a drone logistics company** (USOG, 2018–2025) — 14+ aircraft, up to 18 staff, BVLOS under FAA waiver
     - **USPTO patent filings** (named inventor) in UAV payload and delivery architectures
     - **TraceLock™** — Patent-filed RF threat detection platform (Wi-Fi/BLE/SDR/GPS/ADS-B)
     - **FAA Part 107** certified | **HAM/GMRS** licensed | **career USAF veteran**
