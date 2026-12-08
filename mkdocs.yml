@@ -121,6 +121,13 @@ exclude_docs: |
   innovation/modular-designs.md
   innovation/innovation-blogs.md
 plugins:
+# Self-host Google Fonts and other external assets (no visitor requests to Google).
+# Downloads are kept in privacy-cache/ and committed, so builds don't refetch.
+- privacy:
+    cache_dir: privacy-cache
+    # Self-hosted Plausible stays on its own server; never copy its script.
+    assets_exclude:
+      - analytics.aamcyber.work/*
 - search
 - git-revision-date-localized:
     type: date
